@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>École HADJA MARIAMA KEITA | Formations</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Notre CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .logo {
+            height: 45px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        /* En-tête de page */
+        .page-header {
+            background: linear-gradient(rgba(13, 110, 253, 0.85), rgba(0, 0, 0, 0.8)), 
+                        url('https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1200&auto=format&fit=crop') center/cover no-repeat;
+            padding: 100px 0 60px 0;
+        }
+
+        .level-card {
+            border-radius: 1rem;
+            transition: transform 0.3s ease;
+        }
+
+        .level-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .level-img {
+            width: 100%;
+            height: 340px;
+            object-fit: cover;
+            border-radius: 1rem;
+        }
+
+        .info-box {
+            background-color: #f8f9fa;
+            border-left: 4px solid #0d6efd;
+            padding: 12px 16px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .subject-badge {
+            display: inline-block;
+            background-color: #e9ecef;
+            color: #212529;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            margin-right: 5px;
+            margin-bottom: 6px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+
+<body>
+
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+    <div class="container">
+        <!-- Logo + Nom -->
+        <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
+            <img src="https://cdn.icon-icons.com/icons2/2324/PNG/512/school_building_icon_141121.png"
+                 alt="Logo école"
+                 class="logo me-2 bg-white rounded-circle p-1">
+            HADJA MARIAMA KEITA
+        </a>
+
+        <!-- Bouton mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="apropos.html">À propos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="formations.html">Formations</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="galerie.html">Galerie</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- PAGE HEADER -->
+<header class="page-header text-white text-center mt-5 pt-4">
+    <div class="container py-4">
+        <span class="badge bg-warning text-dark mb-2 px-3 py-2 rounded-pill fw-bold">Programme National Guinéen</span>
+        <h1 class="display-4 fw-bold">Nos Niveaux d'Enseignement</h1>
+        <p class="lead text-light">Un suivi conforme au programme guinéen, renforcé par l'apprentissage de l'anglais et de l'informatique.</p>
+    </div>
+</header>
+
+
+<!-- SECTION 1 : CYCLE PRIMAIRE -->
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <!-- Image Primaire -->
+            <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=800&auto=format&fit=crop" 
+                     class="img-fluid level-img shadow-sm" 
+                     alt="Élèves du primaire en classe">
+            </div>
+
+            <!-- Contenu Primaire -->
+            <div class="col-lg-6">
+                <div class="card border-0 shadow-sm p-4 level-card bg-white">
+                    <span class="badge bg-primary w-auto align-self-start mb-2 px-3 py-2">1ère - 6ème Année (Examen CEE)</span>
+                    <h2 class="fw-bold mb-3 text-primary">Enseignement Élémentaire (Primaire)</h2>
+                    
+                    <!-- Informations Pratiques -->
+                    <div class="row g-2 mb-3">
+                        <div class="col-6">
+                            <div class="info-box">
+                                <small class="text-muted d-block">Tranche d'âge</small>
+                                <strong class="text-dark">5 à 12 ans</strong>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="info-box">
+                                <small class="text-muted d-block">Effectif Max</small>
+                                <strong class="text-dark">30 élèves / salle</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="text-muted mb-3">
+                        Préparation solide pour l'examen d'entrée en 7ème année (CEE) avec une maîtrise de la lecture, du calcul et des valeurs citoyennes.
+                    </p>
+
+                    <h6 class="fw-bold mb-2"><i class="bi bi-book-half text-primary me-2"></i>Matières enseignées au Primaire :</h6>
+                    <div class="mb-3">
+                        <span class="subject-badge">Calcul / Mathématiques</span>
+                        <span class="subject-badge">Rédaction & Dictée</span>
+                        <span class="subject-badge">Lecture & Vocabulaire</span>
+                        <span class="subject-badge">Éducation Civique & Morale (ECM)</span>
+                        <span class="subject-badge">Sciences d'Observation</span>
+                        <span class="subject-badge">Histoire & Géographie</span>
+                        <span class="subject-badge text-primary fw-bold">Initiation Anglais</span>
+                        <span class="subject-badge text-primary fw-bold">Initiation Informatique</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- SECTION 2 : COLLÈGE -->
+<section class="py-5 bg-light border-top border-bottom">
+    <div class="container">
+        <div class="row align-items-center g-5 flex-lg-row-reverse">
+            <!-- Image Collège -->
+            <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=800&auto=format&fit=crop" 
+                     class="img-fluid level-img shadow-sm" 
+                     alt="Collégiens pendant un cours">
+            </div>
+
+            <!-- Contenu Collège -->
+            <div class="col-lg-6">
+                <div class="card border-0 shadow-sm p-4 level-card bg-white">
+                    <span class="badge bg-warning text-dark w-auto align-self-start mb-2 px-3 py-2">7ème - 10ème Année (BEPC)</span>
+                    <h2 class="fw-bold mb-3 text-warning-emphasis">Premier Cycle Secondaire (Collège)</h2>
+
+                    <!-- Informations Pratiques -->
+                    <div class="row g-2 mb-3">
+                        <div class="col-6">
+                            <div class="info-box" style="border-left-color: #ffc107;">
+                                <small class="text-muted d-block">Tranche d'âge</small>
+                                <strong class="text-dark">12 à 16 ans</strong>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="info-box" style="border-left-color: #ffc107;">
+                                <small class="text-muted d-block">Effectif Max</small>
+                                <strong class="text-dark">35 élèves / salle</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="text-muted mb-3">
+                        Encadrement rigoureux préparant les élèves au Brevet d'Études du Premier Cycle (BEPC) et au passage vers le lycée.
+                    </p>
+
+                    <h6 class="fw-bold mb-2"><i class="bi bi-journal-check text-warning me-2"></i>Matières enseignées au Collège :</h6>
+                    <div class="mb-3">
+                        <span class="subject-badge">Mathématiques</span>
+                        <span class="subject-badge">Physique</span>
+                        <span class="subject-badge">Chimie</span>
+                        <span class="subject-badge">Biology (SVT)</span>
+                        <span class="subject-badge">Français (Rédaction / Dictée-Questions)</span>
+                        <span class="subject-badge">Histoire & Géographie</span>
+                        <span class="subject-badge">ECM</span>
+                        <span class="subject-badge text-primary fw-bold">Anglais Renforcé</span>
+                        <span class="subject-badge text-primary fw-bold">Informatique Pratique</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- SECTION 3 : LYCÉE -->
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <!-- Image Lycée -->
+            <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=800&auto=format&fit=crop" 
+                     class="img-fluid level-img shadow-sm" 
+                     alt="Lycéens en salle de classe">
+            </div>
+
+            <!-- Contenu Lycée -->
+            <div class="col-lg-6">
+                <div class="card border-0 shadow-sm p-4 level-card bg-white">
+                    <span class="badge bg-danger w-auto align-self-start mb-2 px-3 py-2">11ème - Terminale (Baccalauréat)</span>
+                    <h2 class="fw-bold mb-3 text-danger">Second Cycle Secondaire (Lycée)</h2>
+
+                    <!-- Informations Pratiques -->
+                    <div class="row g-2 mb-3">
+                        <div class="col-6">
+                            <div class="info-box" style="border-left-color: #dc3545;">
+                                <small class="text-muted d-block">Tranche d'âge</small>
+                                <strong class="text-dark">16 à 19 ans</strong>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="info-box" style="border-left-color: #dc3545;">
+                                <small class="text-muted d-block">Effectif Max</small>
+                                <strong class="text-dark">35 élèves / salle</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="text-muted mb-3">
+                        Préparation spécialisée au Baccalauréat Unique guinéen selon les différentes options nationales.
+                    </p>
+
+                    <h6 class="fw-bold mb-2"><i class="bi bi-mortarboard-fill text-danger me-2"></i>Profils & Matières au Lycée :</h6>
+                    <div class="mb-3">
+                        <span class="subject-badge bg-danger text-white">Sciences Mathématiques</span>
+                        <span class="subject-badge bg-success text-white">Sciences Expérimentales</span>
+                        <span class="subject-badge bg-primary text-white">Sciences Sociales</span>
+                        <hr class="my-2">
+                        <span class="subject-badge">Mathématiques Avancées</span>
+                        <span class="subject-badge">Physique-Chimie</span>
+                        <span class="subject-badge">Biologie / SVT</span>
+                        <span class="subject-badge">Philosophie</span>
+                        <span class="subject-badge">Histoire & Géographie</span>
+                        <span class="subject-badge">Français</span>
+                        <span class="subject-badge text-primary fw-bold">Anglais Académique</span>
+                        <span class="subject-badge text-primary fw-bold">Bureautique & Internet</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+        <p class="mb-0">
+            © 2026 École HADJA MARIAMA KEITA - Tous droits réservés
+        </p>
+    </div>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

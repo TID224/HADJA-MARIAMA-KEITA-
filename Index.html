@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>École HADJA MARIAMA KEITA | Accueil</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Notre CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Styles sur mesure pour un rendu moderne -->
+    <style>
+        .logo {
+            height: 45px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        /* Section Hero avec image de fond et voile sombre */
+        .hero {
+            background: linear-gradient(rgba(13, 110, 253, 0.75), rgba(0, 0, 0, 0.75)), 
+                        url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1200&auto=format&fit=crop') center/cover no-repeat;
+            padding: 120px 0 80px 0;
+        }
+
+        /* Effet de survol élégant sur les cartes */
+        .hover-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .hover-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 1rem 3rem rgba(0,0,0,.175) !important;
+        }
+
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+
+<body>
+
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+
+    <div class="container">
+
+        <!-- Logo + Nom -->
+        <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
+
+            <!-- Logo Icône École -->
+            <img src="https://cdn.icon-icons.com/icons2/2324/PNG/512/school_building_icon_141121.png"
+                 alt="Logo école"
+                 class="logo me-2 bg-white rounded-circle p-1">
+
+            HADJA MARIAMA KEITA
+
+        </a>
+
+
+        <!-- Bouton mobile -->
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">
+                        Accueil
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="apropos.html">
+                        À propos
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="formations.html">
+                        Formations
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="galerie.html">
+                        Galerie
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+
+
+<!-- HERO SECTION -->
+
+<section class="hero text-white">
+
+    <div class="container text-center">
+
+        <h1 class="display-3 fw-bold">
+            Bienvenue à l'école
+            <br>
+            <span class="text-warning">HADJA MARIAMA KEITA</span>
+        </h1>
+
+        <p class="lead mt-3 max-w-75 mx-auto fs-4">
+            Une école d'excellence qui accompagne chaque élève
+            vers la réussite, l'épanouissement et l'avenir.
+        </p>
+
+        <div class="mt-4">
+
+            <a href="apropos.html"
+               class="btn btn-warning btn-lg me-2 fw-semibold shadow">
+
+                Découvrir l'école
+
+            </a>
+
+            <a href="contact.html"
+               class="btn btn-outline-light btn-lg fw-semibold shadow">
+
+                Nous contacter
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+<!-- PRESENTATION RAPIDE -->
+
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <span class="badge bg-primary-subtle text-primary mb-2 px-3 py-2 rounded-pill fw-bold">À propos de nous</span>
+
+                <h2 class="fw-bold mb-3 display-6">
+                    Un cadre d'apprentissage moderne & stimulant
+                </h2>
+
+                <p class="text-muted leading-relaxed fs-5">
+                    L'école HADJA MARIAMA KEITA offre un environnement pédagogique
+                    innovant où chaque élève bénéficie d'un accompagnement sur mesure 
+                    pour développer ses compétences académiques et humaines.
+                </p>
+
+                <a href="apropos.html" class="btn btn-primary btn-lg mt-2 shadow-sm">
+                    En savoir plus <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+
+            </div>
+
+            <div class="col-lg-6 mt-4 mt-lg-0">
+
+                <div class="position-relative">
+                    <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?q=80&w=800&auto=format&fit=crop"
+                         class="img-fluid rounded-4 shadow-lg"
+                         alt="Élèves en classe à l'école HADJA MARIAMA KEITA">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+<!-- NOS POINTS FORTS -->
+
+<section class="bg-light py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="badge bg-primary-subtle text-primary mb-2 px-3 py-2 rounded-pill fw-bold">Nos atouts</span>
+            <h2 class="fw-bold display-6">Pourquoi choisir notre établissement ?</h2>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Carte 1 -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100 hover-card">
+                    <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?q=80&w=600&auto=format&fit=crop" 
+                         class="card-img-top" 
+                         alt="Excellence académique">
+                    <div class="card-body p-4 text-center">
+                        <div class="badge bg-primary p-3 rounded-circle mb-3">
+                            <i class="bi bi-mortarboard-fill fs-3 text-white"></i>
+                        </div>
+                        <h4 class="fw-bold">Excellence académique</h4>
+                        <p class="text-muted mb-0">
+                            Un programme exigeant et adapté aux standards modernes pour garantir le succès de vos enfants.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carte 2 -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100 hover-card">
+                    <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=600&auto=format&fit=crop" 
+                         class="card-img-top" 
+                         alt="Encadrement pédagogique">
+                    <div class="card-body p-4 text-center">
+                        <div class="badge bg-primary p-3 rounded-circle mb-3">
+                            <i class="bi bi-people-fill fs-3 text-white"></i>
+                        </div>
+                        <h4 class="fw-bold">Encadrement passionné</h4>
+                        <p class="text-muted mb-0">
+                            Une équipe d'enseignants qualifiés, à l'écoute et entièrement dédiés à la réussite de chaque élève.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carte 3 -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100 hover-card">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=600&auto=format&fit=crop" 
+                         class="card-img-top" 
+                         alt="Cadre sécurisé">
+                    <div class="card-body p-4 text-center">
+                        <div class="badge bg-primary p-3 rounded-circle mb-3">
+                            <i class="bi bi-shield-check fs-3 text-white"></i>
+                        </div>
+                        <h4 class="fw-bold">Cadre sécurisé</h4>
+                        <p class="text-muted mb-0">
+                            Un environnement propre, sécurisé et bienveillant, propice au travail et à l'épanouissement.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+<footer class="bg-dark text-white py-4">
+
+    <div class="container text-center">
+
+        <p class="mb-0">
+            © 2026 École HADJA MARIAMA KEITA - Tous droits réservés
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Notre JS -->
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

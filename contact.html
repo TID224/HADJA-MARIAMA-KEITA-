@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>École HADJA MARIAMA KEITA | Contact</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Notre CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Styles sur mesure -->
+    <style>
+        .logo {
+            height: 45px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        /* En-tête de page */
+        .page-header {
+            background: linear-gradient(rgba(13, 110, 253, 0.8), rgba(0, 0, 0, 0.8)), 
+                        url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1200&auto=format&fit=crop') center/cover no-repeat;
+            padding: 100px 0 60px 0;
+        }
+
+        /* Animation d'élévation sur les cartes d'information */
+        .info-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0.8rem 2rem rgba(0,0,0,.12) !important;
+        }
+
+        /* Styling du conteneur de la carte */
+        .map-container {
+            border-radius: 1.2rem;
+            overflow: hidden;
+            box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.15);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 400px;
+            border: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+    <div class="container">
+        <!-- Logo + Nom -->
+        <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
+            <img src="https://cdn.icon-icons.com/icons2/2324/PNG/512/school_building_icon_141121.png"
+                 alt="Logo école"
+                 class="logo me-2 bg-white rounded-circle p-1">
+            HADJA MARIAMA KEITA
+        </a>
+
+        <!-- Bouton mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="apropos.html">À propos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="formations.html">Formations</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="galerie.html">Galerie</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- PAGE HEADER -->
+<header class="page-header text-white text-center mt-5 pt-4">
+    <div class="container py-4">
+        <span class="badge bg-warning text-dark mb-2 px-3 py-2 rounded-pill fw-bold">Restons en contact</span>
+        <h1 class="display-4 fw-bold">Contactez-nous</h1>
+        <p class="lead text-light">Une question ? Une demande d'inscription ? Notre équipe est à votre entière disposition.</p>
+    </div>
+</header>
+
+
+<!-- CARTES DE COORDONNÉES RAPIDES -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row g-4">
+
+            <!-- Adresse -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm rounded-4 p-4 text-center h-100 info-card bg-white">
+                    <div class="badge bg-primary p-3 rounded-circle mx-auto mb-3" style="width: 60px; height: 60px;">
+                        <i class="bi bi-geo-alt-fill fs-3 text-white"></i>
+                    </div>
+                    <h5 class="fw-bold">Adresse</h5>
+                    <p class="text-muted mb-0">Foudina / Foulamadina<br>Conakry, République de Guinée</p>
+                </div>
+            </div>
+
+            <!-- Téléphone -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm rounded-4 p-4 text-center h-100 info-card bg-white">
+                    <div class="badge bg-primary p-3 rounded-circle mx-auto mb-3" style="width: 60px; height: 60px;">
+                        <i class="bi bi-telephone-fill fs-3 text-white"></i>
+                    </div>
+                    <h5 class="fw-bold">Téléphone</h5>
+                    <p class="text-muted mb-0">
+                        <a href="tel:+224600000000" class="text-decoration-none text-muted">+224 620 00 00 00</a><br>
+                        <a href="tel:+224600000000" class="text-decoration-none text-muted">+224 660 00 00 00</a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Email & Horaires -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm rounded-4 p-4 text-center h-100 info-card bg-white">
+                    <div class="badge bg-primary p-3 rounded-circle mx-auto mb-3" style="width: 60px; height: 60px;">
+                        <i class="bi bi-clock-fill fs-3 text-white"></i>
+                    </div>
+                    <h5 class="fw-bold">Horaires d'ouverture</h5>
+                    <p class="text-muted mb-0">Lun - Ven : 07h30 - 17h00<br>Samedi : 08h30 - 12h30</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- FORMULAIRE DE CONTACT INTERACTIF & CARTE GOOGLE MAPS -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-5 align-items-start">
+
+            <!-- FORMULAIRE INTERACTIF -->
+            <div class="col-lg-6">
+                <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm border">
+                    <span class="badge bg-primary-subtle text-primary mb-2 px-3 py-2 rounded-pill fw-bold">Message direct</span>
+                    <h3 class="fw-bold mb-4">Envoyez-nous un message</h3>
+
+                    <!-- Alerte de confirmation dynamique -->
+                    <div id="alertSuccess" class="alert alert-success d-none rounded-3" role="alert">
+                        <i class="bi bi-check-circle-fill me-2"></i> Votre message a été envoyé avec succès ! Nous vous répondrons très rapidement.
+                    </div>
+
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="mb-3">
+                            <label for="nom" class="form-label fw-semibold">Nom complet *</label>
+                            <input type="text" class="form-control form-control-lg rounded-3" id="nom" placeholder="Ex: Mamadou Diallo" required>
+                        </div>
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label for="email" class="form-label fw-semibold">Adresse Email *</label>
+                                <input type="email" class="form-control form-control-lg rounded-3" id="email" placeholder="nom@exemple.com" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="telephone" class="form-label fw-semibold">Téléphone</label>
+                                <input type="tel" class="form-control form-control-lg rounded-3" id="telephone" placeholder="+224 ...">
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="sujet" class="form-label fw-semibold">Sujet du message *</label>
+                            <select class="form-select form-select-lg rounded-3" id="sujet" required>
+                                <option value="" selected disabled>Choisissez un sujet...</option>
+                                <option value="inscription">Renseignements sur les Inscriptions</option>
+                                <option value="frais">Tarifs et frais de scolarité</option>
+                                <option value="rendezvous">Demande de rendez-vous avec la Direction</option>
+                                <option value="autre">Autre question</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="message" class="form-label fw-semibold">Votre Message *</label>
+                            <textarea class="form-control rounded-3" id="message" rows="4" placeholder="Écrivez votre message ici..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg w-100 rounded-3 shadow fw-bold">
+                            <i class="bi bi-send-fill me-2"></i> Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- CARTE GOOGLE MAPS (FOUDINA CONAKRY) -->
+            <div class="col-lg-6">
+                <div class="bg-white p-4 rounded-4 shadow-sm border h-100">
+                    <span class="badge bg-primary-subtle text-primary mb-2 px-3 py-2 rounded-pill fw-bold">Localisation</span>
+                    <h3 class="fw-bold mb-3">Où nous trouver ?</h3>
+                    <p class="text-muted mb-4">Notre établissement se situe dans le quartier <strong>Foudina / Foulamadina</strong> à Conakry.</p>
+
+                    <!-- Carte interactive Google Maps -->
+                    <div class="map-container mb-3">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15732.32759972322!2d-13.606277123963489!3d9.673837922254346!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xf1cd6631ad1676f%3A0xb30e713601556a31!2sFoulamadina%2C%20Conakry!5e0!3m2!1sfr!2sgn!4v1710000000000!5m2!1sfr!2sgn" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+
+                    <div class="d-flex align-items-center text-primary fw-semibold">
+                        <i class="bi bi-pin-map-fill fs-4 me-2"></i>
+                        <span>Accessible facilement depuis l'axe principal de Foulamadina.</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- SECTION FAQ INTERACTIVE (QUESTIONS FREQUENTES) -->
+<section class="bg-light py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="badge bg-primary-subtle text-primary mb-2 px-3 py-2 rounded-pill fw-bold">F.A.Q</span>
+            <h2 class="fw-bold display-6">Questions Fréquemment Posées</h2>
+            <p class="text-muted">Trouvez immédiatement des réponses aux questions les plus courantes.</p>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="accordion shadow-sm rounded-4 overflow-hidden" id="faqAccordion">
+
+                    <!-- Question 1 -->
+                    <div class="accordion-item border-0 border-bottom">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button fw-bold fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                Quels sont les documents requis pour l'inscription ?
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted">
+                                Il vous faudra fournir l'extrait d'acte de naissance de l'élève, 4 photos d'identité récentes, le dernier bulletin de notes ou le livret scolaire, ainsi que la copie d'une pièce d'identité du tuteur légal.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 2 -->
+                    <div class="accordion-item border-0 border-bottom">
+                        <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed fw-bold fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                Proposez-vous un service de cantine ou de transport scolaire ?
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted">
+                                Oui, notre établissement dispose d'un espace de restauration encadré ainsi que de lignes de transport scolaire desservant les quartiers environnants de Conakry.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 3 -->
+                    <div class="accordion-item border-0">
+                        <h2 class="accordion-header" id="headingThree">
+                            <button class="accordion-button collapsed fw-bold fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                                Quand débutent les réinscriptions et nouvelles inscriptions ?
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted">
+                                Les inscriptions pour la nouvelle année scolaire s'ouvrent dès le mois de juin et se poursuivent jusqu'à épuisement des places disponibles.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+        <p class="mb-0">
+            © 2026 École HADJA MARIAMA KEITA - Tous droits réservés
+        </p>
+    </div>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Script de traitement interactif du formulaire -->
+<script>
+    function handleFormSubmit(event) {
+        event.preventDefault(); // Empêche le rechargement de la page
+        
+        // Affichage de l'alerte de succès
+        const alertSuccess = document.getElementById('alertSuccess');
+        alertSuccess.classList.remove('d-none');
+        
+        // Réinitialisation des champs du formulaire
+        document.getElementById('contactForm').reset();
+
+        // Remonter en douceur vers l'alerte
+        alertSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+</script>
+
+</body>
+
+</html>
